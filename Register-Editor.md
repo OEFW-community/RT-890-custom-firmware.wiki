@@ -1,5 +1,7 @@
 ## How to use
-Register Editor must be enabled with a `Makefile` flag. It is off by default to save space. Start register by mapping a key (side key or keypad) to the Reg Editor action using the main menu. Register Editor will launch, showing the current register values in blue.  
+Register Editor must be enabled with a `Makefile` flag. It is off by default to save space. So if you want to enable it make sure you have a register-editor enabled firmware build, or build your own. 
+
+Start register by mapping a key (side key or keypad) to the Reg Editor action using the main menu. Register Editor will launch, showing the current register values in blue.  
 The register currently being edited will display in large white font.
 
 ## Keys
