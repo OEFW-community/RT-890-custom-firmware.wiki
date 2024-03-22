@@ -16,3 +16,37 @@
 | ENABLE_TX_BAR                  | Display vox level bar when TX                                                                              |
 | ENABLE_SCANLIST_DISPLAY        | Display scanlists membership instead of empty RSSI grid in channel mode when radio not RX/TX               |
 | ENABLE_KEEP_MONITOR_MODE_UP_DN | Keep monitor mode when pressing up/down keys to change frequency                                           |
+
+
+### UART_DEBUG
+Enables UART debug output. Useful if you pretend to develop the firmware.
+
+### MOTO_STARTUP_TONE
+
+### ENABLE_AM_FIX
+
+### ENABLE_ALT_SQUELCH
+
+### ENABLE_STATUS_BAR_LINE
+
+### ENABLE_NOAA
+
+### ENABLE_SPECTRUM
+
+### ENABLE_SPECTRUM_PRESETS (`ENABLE_SPECTRUM` required)
+
+### ENABLE_FM_RADIO
+
+### ENABLE_LTO
+
+### ENABLE_OPTIMIZED
+
+### ENABLE_SLOWER_RSSI_TIMER
+
+### ENABLE_RX_BAR
+
+### ENABLE_TX_BAR
+
+### ENABLE_SCANLIST_DISPLAY
+
+### ENABLE_KEEP_MONITOR_MODE_UP_DN
