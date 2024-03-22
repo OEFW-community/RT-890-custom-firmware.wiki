@@ -5,3 +5,4 @@ We invite you to contribute to this project. Please join the [Telegram group](ht
 
 - [Default shortcut keys](Default-shortcut-keys)
 - [Scanning](Scanning)
+- [Tunnable squelch](Tunable-Squelch)
