@@ -5,6 +5,7 @@ We invite you to contribute to this project. Please join the [Telegram group](ht
 
 - [Customizations](Customizations)
 - [Default shortcut keys](Default-shortcut-keys)
+- [Register Editor](Register-Editor)
 - [Scanning](Scanning)
-- [Tunnable squelch](Tunable-Squelch)
 - [Spectrum](Spectrum)
+- [Tunnable squelch](Tunable-Squelch)
