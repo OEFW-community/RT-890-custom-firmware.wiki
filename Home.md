@@ -3,6 +3,7 @@ We invite you to contribute to this project. Please join the [Telegram group](ht
 
 **Table of contents**
 
+- [Building and flashing](Building-and-flashing)
 - [Customizations](Customizations)
 - [Default shortcut keys](Default-shortcut-keys)
 - [Register Editor](Register-Editor)
