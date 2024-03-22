@@ -1,1 +1,6 @@
-Welcome to the RT-890-custom-firmware wiki!
+Welcome to the documentation for OEFW-community/RT-890-custom-firmware!  
+We invite you to contribute to this project. Please join the [Telegram group](https://t.me/RT890_OEFW).
+
+**Table of contents**
+
+- [Default shortcut keys](Default-shortcut-keys)
