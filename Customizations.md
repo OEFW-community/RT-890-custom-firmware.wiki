@@ -48,5 +48,9 @@ Enables UART debug output. Useful if you pretend to develop the firmware.
 ### ENABLE_TX_BAR
 
 ### ENABLE_SCANLIST_DISPLAY
+_Default: **OFF**_  
+Display scanlists membership instead of empty RSSI grid in channel mode while radio is not RX/TX 
 
-### ENABLE_KEEP_MONITOR_MODE_UP_DN
+### ENABLE_KEEP_MONITOR_MODE_UP_DN 
+_Default: **OFF**_  
+Keep monitor mode when pressing up/down keys to change frequency/memory
