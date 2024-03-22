@@ -1,4 +1,3 @@
-# Default Shortcut Keys
 The following actions run when **long-pressing** the button.
 
 | Default key | Description                          |
