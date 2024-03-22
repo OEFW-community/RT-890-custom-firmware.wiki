@@ -3,5 +3,5 @@ We invite you to contribute to this project. Please join the [Telegram group](ht
 
 **Table of contents**
 
-- [Default shortcut keys](../Default-shortcut-keys)
-- [Scanning](../Scanning)
+- [Default shortcut keys](Default-shortcut-keys)
+- [Scanning](Scanning)
