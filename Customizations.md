@@ -68,6 +68,7 @@ Change to 0 to disable displaying the TX audio level bar.
 
 ### ENABLE_SCANLIST_DISPLAY
 _Default: **OFF**_  
+_Weight: 252B_
 Display scanlists membership instead of empty RSSI grid in channel mode while radio is not RX/TX 
 
 ### ENABLE_KEEP_MONITOR_MODE_UP_DN 
