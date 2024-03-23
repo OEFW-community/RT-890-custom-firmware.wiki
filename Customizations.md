@@ -47,10 +47,16 @@ Link time optimization. Should yield smaller size binaries. **[Breaks RX meter a
 ### ENABLE_OPTIMIZED
 
 ### ENABLE_SLOWER_RSSI_TIMER
+_Default: **ON**_ 
+Increases the interval between display updates. This helps with knocking-like interferences around PMR446 frequencies.
 
 ### ENABLE_RX_BAR
+_Default: **ON**_ 
+Change to 0 to disable displaying the RX RSSI indicator bar.
 
 ### ENABLE_TX_BAR
+_Default: **ON**_ 
+Change to 0 to disable displaying the TX audio level bar.
 
 ### ENABLE_SCANLIST_DISPLAY
 _Default: **OFF**_  
