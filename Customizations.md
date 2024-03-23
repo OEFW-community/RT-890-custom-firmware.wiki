@@ -35,10 +35,17 @@ Display a yellow line dividing the status bar from the rest of the UI.
 ### ENABLE_NOAA
 
 ### ENABLE_SPECTRUM
+_Default: **ON**_  
 
-### ENABLE_SPECTRUM_PRESETS (`ENABLE_SPECTRUM` required)
+### ENABLE_SPECTRUM_PRESETS (`` required)
+_Default: **ON**_  
+_Weight: 1.4kB_  
+_Requires: `ENABLE_SPECTRUM`_  
 
 ### ENABLE_FM_RADIO
+_Default: **ON**_  
+_Weight: 2.6kB_  
+Enables the broadcast FM receiver chip.
 
 ### ENABLE_LTO
 _Default: **OFF**_  
