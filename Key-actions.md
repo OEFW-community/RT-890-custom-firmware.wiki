@@ -1,32 +1,34 @@
-Dual display
-TX Frequency
-Lock
-Spectrum
-Dark Mode
-AGC Mode
-Mic Gain
-Modulation
-Bandwidth
-None
-Monitor
-Freq detect
-Repeat Mode
-Preset CH
-Local Alarm
-Remote Alarm
-NOAA
-Send Tone
-Roger Beep
-FM Radio
-Freq scanner
-Flashlight
-AM Fix
-VOX
-TX Power
-SQ Level
-Dual standby
-Backlight
-Freq step
-Key beep
-Toggle SList
-DTMF Decode
+| Functions    |
+|--------------|
+| AGC Mode     |
+| AM Fix       |
+| Backlight    |
+| Bandwidth    |
+| Dark Mode    |
+| DTMF Decode  |
+| Dual display |
+| Dual standby |
+| Flashlight   |
+| FM Radio     |
+| Freq detect  |
+| Freq scanner |
+| Freq step    |
+| Key beep     |
+| Local Alarm  |
+| Lock         |
+| Mic Gain     |
+| Modulation   |
+| Monitor      |
+| NOAA         |
+| None         |
+| Preset CH    |
+| Remote Alarm |
+| Repeat Mode  |
+| Roger Beep   |
+| Send Tone    |
+| Spectrum     |
+| SQ Level     |
+| Toggle SList |
+| TX Frequency |
+| TX Power     |
+| VOX          |
