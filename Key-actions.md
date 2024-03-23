@@ -1,3 +1,5 @@
+Complete list of actions you can bind to side keys, or long-press on any key except UP or DOWN.
+
 | Functions    |
 |--------------|
 | AGC Mode     |
