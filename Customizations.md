@@ -40,6 +40,9 @@ Display a yellow line dividing the status bar from the rest of the UI.
 ### ENABLE_FM_RADIO
 
 ### ENABLE_LTO
+_Default: **OFF**_  
+Link time optimization. Should yield smaller size binaries. **[Breaks RX meter and VOX](https://github.com/OEFW-community/RT-890-custom-firmware/issues/98).** 
+
 
 ### ENABLE_OPTIMIZED
 
