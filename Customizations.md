@@ -18,65 +18,70 @@
 | MOTO_STARTUP_TONE              | Moto XPS startup beeps                                                                                     | 1       |
 | UART_DEBUG                     | UART debug output                                                                                          | 0       |
 
-
-### UART_DEBUG
-Enables UART debug output. Useful if you pretend to develop the firmware.
-
-### MOTO_STARTUP_TONE
+### ENABLE_ALT_SQUELCH
+_Default: **ON**_  
 
 ### ENABLE_AM_FIX
-
-### ENABLE_ALT_SQUELCH
-
-### ENABLE_STATUS_BAR_LINE
-_Default: **OFF**_  
-Display a yellow line dividing the status bar from the rest of the UI.
-
-### ENABLE_NOAA
-_Default: **OFF**_
-NOAA weather channels
-
-### ENABLE_SPECTRUM
 _Default: **ON**_  
-
-### ENABLE_SPECTRUM_PRESETS (`` required)
-_Default: **ON**_  
-_Weight: 1.4kB_  
-_Requires: `ENABLE_SPECTRUM`_  
 
 ### ENABLE_FM_RADIO
 _Default: **ON**_  
 _Weight: 2.6kB_  
 Enables the broadcast FM receiver chip.
 
+### ENABLE_KEEP_MONITOR_MODE_UP_DN 
+_Default: **OFF**_  
+Keep monitor mode when pressing up/down keys to change frequency/memory
+
 ### ENABLE_LTO
 _Default: **OFF**_  
 Link time optimization. Should yield smaller size binaries. **[Breaks RX meter and VOX](https://github.com/OEFW-community/RT-890-custom-firmware/issues/98).** 
 
-### ENABLE_OPTIMIZED
+### ENABLE_NOAA
+_Default: **OFF**_
+NOAA weather channels
 
-### ENABLE_SLOWER_RSSI_TIMER
+### ENABLE_OPTIMIZED
 _Default: **ON**_ 
-Increases the interval between display updates. This helps with knocking-like interferences around PMR446 frequencies.
+
+### ENABLE_REGISTER_EDIT
+_Default: **OFF**_  
+_Weight: 0.5kB_  
+Documentation here: [Register Editor](Register-Editor)
 
 ### ENABLE_RX_BAR
 _Default: **ON**_ 
 Change to 0 to disable displaying the RX RSSI indicator bar.
-
-### ENABLE_TX_BAR
-_Default: **ON**_ 
-Change to 0 to disable displaying the TX audio level bar.
 
 ### ENABLE_SCANLIST_DISPLAY
 _Default: **OFF**_  
 _Weight: 252B_
 Display scanlists membership instead of empty RSSI grid in channel mode while radio is not RX/TX 
 
-### ENABLE_KEEP_MONITOR_MODE_UP_DN 
-_Default: **OFF**_  
-Keep monitor mode when pressing up/down keys to change frequency/memory
+### ENABLE_SPECTRUM
+_Default: **ON**_
+Enables the spectrum bars / waterfall function. Documentation [here](Spectrum).
 
-### ENABLE_REGISTER_EDIT
+### ENABLE_SPECTRUM_PRESETS (`` required)
+_Default: **ON**_  
+_Weight: 1.4kB_  
+_Requires: `ENABLE_SPECTRUM`_  
+
+### ENABLE_STATUS_BAR_LINE
 _Default: **OFF**_  
-_Weight: 0.5kB_  
-Documentation here: [Register Editor](Register-Editor)
+Display a yellow line dividing the status bar from the rest of the UI.
+
+### ENABLE_SLOWER_RSSI_TIMER
+_Default: **ON**_ 
+Increases the interval between display updates. This helps with knocking-like interferences around PMR446 frequencies.
+
+### ENABLE_TX_BAR
+_Default: **ON**_ 
+Change to 0 to disable displaying the TX audio level bar.
+
+### MOTO_STARTUP_TONE
+_Default: **ON**_ 
+
+### UART_DEBUG
+_Default: **OFF**_ 
+Enables UART debug output. Useful if you pretend to develop the firmware.
