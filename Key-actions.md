@@ -24,6 +24,7 @@ Complete list of actions you can bind to side keys, or long-press on any key exc
 | NOAA         |
 | None         |
 | Preset CH    |
+| Reg Editor   |
 | Remote Alarm |
 | Repeat Mode  |
 | Roger Beep   |
