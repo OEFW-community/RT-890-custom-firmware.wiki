@@ -74,6 +74,6 @@ Display scanlists membership instead of empty RSSI grid in channel mode while ra
 _Default: **OFF**_  
 Keep monitor mode when pressing up/down keys to change frequency/memory
 
-### ENABLE_REGISTER_EDITOR
+### ENABLE_REGISTER_EDIT
 _Default: **OFF**_  
 _Weight: 0.5kB_  
