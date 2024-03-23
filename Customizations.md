@@ -28,6 +28,8 @@ Enables UART debug output. Useful if you pretend to develop the firmware.
 ### ENABLE_ALT_SQUELCH
 
 ### ENABLE_STATUS_BAR_LINE
+_Default: **OFF**_  
+Display a yellow line dividing the status bar from the rest of the UI.
 
 ### ENABLE_NOAA
 
