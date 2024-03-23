@@ -77,3 +77,4 @@ Keep monitor mode when pressing up/down keys to change frequency/memory
 ### ENABLE_REGISTER_EDIT
 _Default: **OFF**_  
 _Weight: 0.5kB_  
+Documentation here: [Register Editor](Register-Editor)
