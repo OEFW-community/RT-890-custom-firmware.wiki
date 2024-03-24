@@ -75,6 +75,9 @@ _Requires: `ENABLE_SPECTRUM`_
 _Default: **OFF**_  
 Display a yellow line dividing the status bar from the rest of the UI.
 
+![image](https://github.com/OEFW-community/RT-890-custom-firmware/assets/26873/22c0d752-9424-42b5-a085-0bb86504937c)
+
+
 ### ENABLE_SLOWER_RSSI_TIMER
 _Default: **ON**_ 
 Increases the interval between display updates. This helps with knocking-like interferences around PMR446 frequencies.
