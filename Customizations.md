@@ -33,6 +33,11 @@ Enables the broadcast FM receiver chip.
 _Default: **OFF**_  
 Keep monitor mode when pressing up/down keys to change frequency/memory
 
+
+https://github.com/OEFW-community/RT-890-custom-firmware/assets/26873/361fa20e-5bfc-4527-bb6a-279995c27c38
+
+
+
 ### ENABLE_LTO
 _Default: **OFF**_  
 Link time optimization. Should yield smaller size binaries. **[Breaks RX meter and VOX](https://github.com/OEFW-community/RT-890-custom-firmware/issues/98).** 
