@@ -56,7 +56,11 @@ Change to 0 to disable displaying the RX RSSI indicator bar.
 ### ENABLE_SCANLIST_DISPLAY
 _Default: **OFF**_  
 _Weight: 252B_
-Display scanlists membership instead of empty RSSI grid in channel mode while radio is not RX/TX 
+Display scanlists membership instead of empty RSSI grid in channel mode while radio is not RX/TX
+
+![image](https://github.com/OEFW-community/RT-890-custom-firmware/assets/26873/bacd13de-f903-4af4-b6e3-63a668b8560b)
+
+
 
 ### ENABLE_SPECTRUM
 _Default: **ON**_
