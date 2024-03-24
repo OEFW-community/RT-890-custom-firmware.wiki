@@ -53,13 +53,15 @@ Documentation here: [Register Editor](Register-Editor)
 _Default: **ON**_ 
 Change to 0 to disable displaying the RX RSSI indicator bar.
 
+![image](https://github.com/OEFW-community/RT-890-custom-firmware/assets/26873/51c89cbd-657f-408e-8abe-8b1eda8d8ebc)
+
+
 ### ENABLE_SCANLIST_DISPLAY
 _Default: **OFF**_  
 _Weight: 252B_
 Display scanlists membership instead of empty RSSI grid in channel mode while radio is not RX/TX
 
 ![image](https://github.com/OEFW-community/RT-890-custom-firmware/assets/26873/bacd13de-f903-4af4-b6e3-63a668b8560b)
-
 
 
 ### ENABLE_SPECTRUM
@@ -85,6 +87,9 @@ Increases the interval between display updates. This helps with knocking-like in
 ### ENABLE_TX_BAR
 _Default: **ON**_ 
 Change to 0 to disable displaying the TX audio level bar.
+
+![image](https://github.com/OEFW-community/RT-890-custom-firmware/assets/26873/00c7e9c2-ab89-49d8-a033-16a3a947f913)
+
 
 ### MOTO_STARTUP_TONE
 _Default: **ON**_ 
