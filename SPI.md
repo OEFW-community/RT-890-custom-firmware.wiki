@@ -13,3 +13,6 @@ The "Backup SPI" button is used to make a backup of the 4MBytes SPI flash on the
 
 If you have problems with the "Failed to open port" unplug the cable from your PC, and plug it in again.
 
+## SPI memory restore
+
+SPI backups can be restore to the radio using the CLI restore tool available here: https://github.com/OEFW-community/RT-890-SPI-Restore-CLI
